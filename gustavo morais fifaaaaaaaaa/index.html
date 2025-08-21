@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portal acessível sobre FIFA Mobile com recursos multimídia e interativos.">
+    <title>Portal FIFA Mobile Acessível</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="accessibility.js" defer></script>
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link" tabindex="0">Pular para o conteúdo principal</a>
+    
+    <div class="accessibility-panel" role="region" aria-label="Painel de Acessibilidade">
+        <button id="accessibility-toggle" aria-expanded="false" aria-controls="accessibility-options" aria-label="Abrir opções de acessibilidade">♿</button>
+        
+        <div id="accessibility-options" aria-hidden="true" class="accessibility-options">
+            <h3>Opções de Acessibilidade</h3>
+
+            <div class="accessibility-group">
+                <h4>Contraste</h4>
+                <button id="high-contrast" class="accessibility-btn" aria-pressed="false">Alto Contraste</button>
+                <button id="dark-mode" class="accessibility-btn" aria-pressed="false">Modo Escuro</button>
+            </div>
+
+            <div class="accessibility-group">
+                <h4>Tamanho da Fonte</h4>
+                <button id="font-smaller" class="accessibility-btn">A-</button>
+                <button id="font-normal" class="accessibility-btn">A</button>
+                <button id="font-larger" class="accessibility-btn">A+</button>
+            </div>
+
+            <div class="accessibility-group">
+                <h4>Intérprete de Libras</h4>
+                <button id="libras-toggle" class="accessibility-btn" aria-pressed="false">Ativar Libras</button>
+            </div>
+
+            <div class="accessibility-group">
+                <h4>Navegação</h4>
+                <button id="keyboard-nav" class="accessibility-btn" aria-pressed="false">Destacar Foco</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="libras-interpreter" id="libras-interpreter" aria-label="Intérprete de Libras">
+        <div id="libras-video" class="libras-video"></div>
+        <div class="libras-controls">
+            <button class="libras-close" aria-label="Fechar intérprete de Libras">×</button>
+        </div>
+    </div>
+
+    <nav role="navigation" aria-label="Menu Principal">
+        <div class="nav-container">
+            <h1>Portal FIFA Mobile</h1>
+            <ul class="nav-links" role="tablist">
+                <li><button class="nav-link active" data-tab="home" role="tab" aria-selected="true" aria-controls="home" tabindex="0">Início</button></li>
+                <li><button class="nav-link" data-tab="about" role="tab" aria-selected="false" aria-controls="about" tabindex="-1">Sobre o Jogo</button></li>
+                <li><button class="nav-link" data-tab="video" role="tab" aria-selected="false" aria-controls="video" tabindex="-1">Vídeo</button></li>
+                <li><button class="nav-link" data-tab="tips" role="tab" aria-selected="false" aria-controls="tips" tabindex="-1">Dicas e Hacks</button></li>
+                <li><button class="nav-link" data-tab="comments" role="tab" aria-selected="false" aria-controls="comments" tabindex="-1">Comentários</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content" tabindex="-1" role="main">
+        <section id="home" class="tab-content active" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
+            <div class="hero">
+                <h2>Bem-vindo ao Portal FIFA Mobile</h2>
+                <p>Explore uma experiência interativa profissional com vídeos, dicas, música e comentários!</p>
+            </div>
+
+            <div class="card">
+                <h3>Sobre o Portal FIFA Mobile</h3>
+                <p>Este portal oferece uma experiência imersiva sobre um jogo de futebol, jogo online, ganhar recompensas, passar nível, é um jogo da EA SPORTS, aproveite para jogar. E a minha web está com recursos multimídia avançados, música interativa e áreas para personalização de conteúdo.</p>
+            </div>
+
+            <div class="players-gallery">
+                <h3>Fotos de alguns Jogadores que eu tenho</h3>
+                <figure>
+                    <img id="ronaldo-fenomeno" src="assets/img/foto do jogador Ronaldo Fenomeno.jpg" alt="Ronaldo Fenômeno - Rating 94" loading="lazy">
+                    <figcaption>Ronaldo Fenômeno - Rating 94</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/img/endrick.jpg" alt="Endrick - Rating 102" loading="lazy">
+                    <figcaption>Endrick - Rating 102</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/img/Kaká.jpg" alt=" Kaká" loading="lazy">
+                    <figcaption>Kaká - Rating 103</figcaption>
+                </figure>
+            </div>
+
+            <audio controls aria-label="Música de Fundo - Início">
+                <source src="assets/music/MakeItLookEasy_NewEAFCMobileSoundtrack_Teamoftheseasonevent_Fullversion (1).m4a" type="audio/mp4">
+                Seu navegador não suporta áudio HTML5. Baixe o arquivo de áudio.
+            </audio>
+        </section>
+
+        <section id="about" class="tab-content" role="tabpanel" aria-labelledby="about-tab" tabindex="-1">
+            <div class="card">
+                <img src="assets/img/logo do Fifa Mobile.jpg" alt="logo fifa mobile"></logo>
+                <h3>Sobre o Jogo</h3>
+                <p>Jogo com o tricolor São Paulo FC 🟥⬜⬛ no jogo FIFA Mobile, falando mais sobre o meu time, criado em 25 de janeiro de 1930, usa as cores vermelho, branco e preto. O estádio dele é o Morumbis, somos tricampeão Mundial, e temos todos os troféus. No jogo eu estou no GER 104, que significa o condicionamento bom do meu time, quanto mais você vai trocando jogador ou ganhou um, você pode colocar na escalação do seu time, que talvez ele aumenta o GER. Se não aumentar é porque você já tem no seu time outros jogadores com o mesmo número de potencial igual mostrado na aba anterior das fotos dos jogadores, cada partida você pode ganhar recompensas como diamante, jogadores e etc. Este jogo é uma experiência interativa de futebol, jogando com seus amigos, fica ainda melhor, quem gosta desse esporte, recomendo baixá-lo e se divirta-se!</p>
+
+                <div class="game-details">
+                    <h4>Detalhes do Jogo</h4>
+                    <dl>
+                        <dt>Gênero:</dt><dd>Esporte</dd>
+                        <dt>Plataforma:</dt><dd>Mobile (Android/iOS)</dd>
+                        <dt>Desenvolvedor:</dt><dd>EA Sports</dd>
+                        <dt>Lançamento:</dt><dd>2016</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <audio controls aria-label="Música de Fundo - Sobre o Jogo">
+                <source src="assets/music/MakeItLookEasy_NewEAFCMobileSoundtrack_Teamoftheseasonevent_Fullversion (1).m4a" type="audio/mp4">
+                Seu navegador não suporta áudio HTML5. Baixe o arquivo de áudio.
+            </audio>
+        </section>
+
+        <section id="video" class="tab-content" role="tabpanel" aria-labelledby="video-tab" tabindex="-1">
+            <div class="card">
+                <h3>Vídeo do YouTube</h3>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/SEU_VIDEO_ID_AQUI" title="Vídeo demonstrativo sobre gameplay e recursos do FIFA Mobile" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <audio controls aria-label="Música de Fundo - Vídeo">
+                <source src="assets/music/MakeItLookEasy_NewEAFCMobileSoundtrack_Teamoftheseasonevent_Fullversion (1).m4a" type="audio/mp4">
+                Seu navegador não suporta áudio HTML5. Baixe o arquivo de áudio.
+            </audio>
+
+            <form>
+                <h3>Adicionar Informações</h3>
+                <div class="form-group">
+                    <label for="info-title">Título</label>
+                    <input type="text" id="info-title" required aria-required="true" aria-describedby="info-title-help">
+                    <small id="info-title-help" class="form-help">Digite um título descritivo para sua informação</small>
+                </div>
+                <div class="form-group">
+                    <label for="info-content">Conteúdo</label>
+                    <textarea id="info-content" rows="4" required aria-required="true" aria-describedby="info-content-help"></textarea>
+                    <small id="info-content-help" class="form-help">Descreva detalhadamente a informação que deseja adicionar</small>
+                </div>
+                <button type="submit" class="btn-primary">Salvar Informação</button>
+            </form>
+        </section>
+
+        <section id="tips" class="tab-content" role="tabpanel" aria-labelledby="tips-tab" tabindex="-1">
+            <div class="card">
+                <h3>Dicas e Hacks</h3>
+                <ul class="tips-list">
+                    <li>Jogando cada partida, você poderá ganhar recompensas, passando de nível e passando de fase, como Internacional 5,4 e etc.</li>
+                    <li>Ao adicionar Pique e Habilidade, segurando botão, você pode correr rápido, e ao clicar ele vai dar drible.</li>
+                    <li>Na opção dentro da partida, você pode apertar nas três opções no canto direito em cima e colocar figurinhas para um outro jogador poder ver.</li>
+                    <li>Segurando o botão passe você poderá passar um passe longo, e clicando poderá dar o passe curto.</li>
+                </ul>
+            </div>
+
+            <audio controls aria-label="Música de Fundo - Dicas">
+                <source src="assets/music/MakeItLookEasy_NewEAFCMobileSoundtrack_Teamoftheseasonevent_Fullversion (1).m4a" type="audio/mp4">
+                Seu navegador não suporta áudio HTML5. Baixe o arquivo de áudio.
+            </audio>
+
+            <form>
+                <h3>Adicionar Dicas</h3>
+                <div class="form-group">
+                    <label for="tip-title">Título da Dica</label>
+                    <input type="text" id="tip-title" required aria-required="true" aria-describedby="tip-title-help">
+                    <small id="tip-title-help" class="form-help">Digite um título claro para sua dica</small>
+                </div>
+                <div class="form-group">
+                    <label for="tip-description">Descrição</label>
+                    <textarea id="tip-description" rows="4" required aria-required="true" aria-describedby="tip-description-help"></textarea>
+                    <small id="tip-description-help" class="form-help">Explique detalhadamente sua dica ou hack</small>
+                </div>
+                <button type="submit" class="btn-primary">Salvar Dica</button>
+            </form>
+        </section>
+
+        <section id="comments" class="tab-content" role="tabpanel" aria-labelledby="comments-tab" tabindex="-1">
+            <form id="comment-form">
+                <h3>Comentários</h3>
+                <div class="form-group">
+                    <label for="name">Seu Nome</label>
+                    <input type="text" id="name" required aria-required="true" aria-describedby="name-help">
+                    <small id="name-help" class="form-help">Digite seu nome</small>
+                </div>
+                <div class="form-group">
+                    <label for="comment">Seu Comentário</label>
+                    <textarea id="comment" rows="4" required aria-required="true" aria-describedby="comment-help"></textarea>
+                    <small id="comment-help" class="form-help">Compartilhe sua opinião sobre o FIFA Mobile</small>
+                </div>
+                <button type="submit" class="btn-primary">Enviar Comentário</button>
+            </form>
+
+
+            <audio controls aria-label="Música de Fundo - Comentários">
+                <source src="assets/music/MakeItLookEasy_NewEAFCMobileSoundtrack_Teamoftheseasonevent_Fullversion (1).m4a" type="audio/mp4">
+                Seu navegador não suporta áudio HTML5. Baixe o arquivo de áudio.
+            </audio>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>© 2025 Portal FIFA Mobile Acessível. Todos os direitos reservados.</p>
+        <p>Site desenvolvido com recursos de acessibilidade para pessoas com deficiência.</p>
+    </footer>
+
+    <!-- Integração do VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+</body>
+</html>
+accessibility.js
